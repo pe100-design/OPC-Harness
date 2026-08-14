@@ -124,3 +124,5 @@ Public commit messages say **what changed in the project**, not what happened in
 
 `PROJECT_STATE.md` may be blunt (Internal Truth).  
 Public README and git history must not expose construction noise (Public Narrative).
+
+Do **not** rewrite public git history for ordinary copy edits. After others may have forked, starred, or cloned, fix wording with a new commit. Rewrite history only to remove secrets, real personal data, or a wrong published author identity.

@@ -17,7 +17,7 @@ That decision was real. It had been written down. Some work had even been done.
 | Current preview | Rename **present**. Visual experiments had been tried and rolled back. |
 | Current production | Page title still showed the **old** name next to the new one. Live process identity was `unknown`. |
 
-A stash held an older attempt at the same rename, mixed with unrelated WIP. The stash was not the product.
+A temporary holding area (stash) held an older attempt at the same rename, mixed with unrelated WIP. The stash was not the product.
 
 ## What the agents did wrong
 

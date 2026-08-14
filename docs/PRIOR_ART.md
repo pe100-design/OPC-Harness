@@ -1,7 +1,8 @@
-# Mechanism Extract — ADOPT / ADAPT / AVOID
+# Design notes / Prior art
 
-> Narrow pass after Landscape Audit. Sources deeply read (README + key protocol files), not star counts.
-> Date: 2026-08-14. Target: **OPC Harness / Project Truth** v0.1 → v0.2.
+OPC Harness v0.1 借鉴了哪些已有机制，以及明确没有采用什么。
+
+Sources were read from README and protocol files, not star counts. Sampled 2026-08-14.
 
 ## Verdict in one line
 

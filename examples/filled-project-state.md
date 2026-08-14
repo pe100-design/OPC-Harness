@@ -13,7 +13,7 @@ This is **not** the blank template. Copy `template/PROJECT_STATE.md` into your r
 1. User-visible rename: decided, still not live
 2. Preview has the rename; official line does not
 3. Production title still shows the old name — FIX REQUIRED
-4. A stash holds an older rename attempt — do not pop whole bag
+4. A temporary holding area (stash) holds an older rename attempt — do not pop the whole bag
 
 ---
 
@@ -63,7 +63,7 @@ Reading tip: **decision=yes** and **production=no** in the same row is normal �
 
 Also:
 
-- stash `<mixed-wip-stash>`: older rename + unrelated WIP — **not** canonical
+- temporary holding area (stash) `<mixed-wip-stash>`: older rename + unrelated WIP — **not** canonical
 
 ---
 

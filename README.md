@@ -128,7 +128,7 @@ Harness 是你和复杂工程世界之间的**缓冲层**。
 
 - 中文一页介绍：[`docs/INTRO.zh.md`](docs/INTRO.zh.md)
 - 填好后应该长这样：[`examples/filled-project-state.md`](examples/filled-project-state.md)
-- 机制从哪借、明确不借什么：[`docs/MECHANISM_EXTRACT.md`](docs/MECHANISM_EXTRACT.md)
+- 借鉴了什么、明确没采用什么：[`docs/PRIOR_ART.md`](docs/PRIOR_ART.md)
 
 ### 小词典（只记一次）
 
