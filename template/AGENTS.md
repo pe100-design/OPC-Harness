@@ -126,3 +126,5 @@ Public commit messages say **what changed in the project**, not what happened in
 Public README and git history must not expose construction noise (Public Narrative).
 
 Do **not** rewrite public git history for ordinary copy edits. After others may have forked, starred, or cloned, fix wording with a new commit. Rewrite history only to remove secrets, real personal data, or a wrong published author identity.
+
+When writing **Chinese** copy for a public kit derived from this template: real problems first; plain speech before English names; prefer “what happened” over abstract slogans. Judgment test: would a Chinese product manager explain it this way to a friend in a café? If not, rewrite.
