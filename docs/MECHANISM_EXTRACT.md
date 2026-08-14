@@ -113,7 +113,7 @@ Boundary sentence (keep in README):
 
 | When | Change |
 |------|--------|
-| **v0.1.1** (before public) | **Done** — templates + `examples/filled-project-state.md` (anonymized; publish-ready after Owner PASS) |
+| **v0.1.1** | **Done** — templates + `examples/filled-project-state.md` |
 | **v0.2** | `workspace-truth` check Skill: machine SAFE/STALE; human one-line; optional live production probe |
 | **Later** | Soft-merge into existing AGENTS.md; never require empty-repo bootstrap |
 

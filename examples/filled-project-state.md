@@ -2,8 +2,6 @@
 
 This is **not** the blank template. Copy `template/PROJECT_STATE.md` into your repo; use this file only to see what a filled map looks like when three agents would otherwise disagree.
 
-Anonymized case: product names, domains, ports, and exact SHAs removed.
-
 ---
 
 # Project State

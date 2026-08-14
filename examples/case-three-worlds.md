@@ -1,6 +1,6 @@
-# Case: three agents, four facts (anonymized)
+# Case: three agents, four facts
 
-This happened on a real solo-built product. Names, domains, and ports are gone. The pattern is the point.
+This happened on a real solo-built product. The pattern is the point.
 
 ## What the owner already knew
 

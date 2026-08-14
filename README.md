@@ -94,7 +94,7 @@ Harness 是你和复杂工程世界之间的**缓冲层**。
 
 ---
 
-## 现在开源了什么（诚实版）
+## 现在开源了什么
 
 完整 OPC Harness 在真实产品施工里已经长出多块（施工三角色、发布基线、Production Gate、Dev Preview、冲突协议等）。  
 **本仓库 v0.1 先开源最底层：Project Truth（项目事实层）。**
@@ -149,24 +149,12 @@ Harness 是你和复杂工程世界之间的**缓冲层**。
 开发中出现过：一个 Agent 说「命名从没改过」，另一个却从临时存放区找到了历史实现；预览里已经换了名字，线上标题却还是旧的。  
 三个窗口，三个世界。
 
-完整叙述（已脱敏）：[`examples/case-three-worlds.md`](examples/case-three-worlds.md)  
+完整叙述：[`examples/case-three-worlds.md`](examples/case-three-worlds.md)  
 填完的地图长什么样：[`examples/filled-project-state.md`](examples/filled-project-state.md)
 
 这证明的不是「多 Agent memory 模板」，而是：
 
 > **长期做真实产品时，人和 Agent 必须共享同一份「现在到底发生了什么」。**
-
----
-
-## 成功标准（不是看 stars）
-
-找 3～5 个会用 Cursor、但不是工程师的人。只给上面那一句协议。十分钟后问：
-
-1. 知不知道哪一个才是正式版本？
-2. 新开的 Agent 会不会先读项目状态，而不是重新猜？
-3. 当你说「我记得以前做过」时，Agent 还会不会武断说「没有」？
-
-有 2～3 人觉得省脑子，就值得继续把 Preview / Release 层开进来。
 
 ---
 
