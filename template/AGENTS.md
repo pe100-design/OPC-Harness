@@ -87,3 +87,40 @@ Load `.cursor/skills/project-truth/SKILL.md` when the human asks:
 - what is true right now
 
 Then follow that skill. Do not answer from conversation memory alone.
+
+---
+
+## Public repository boundary
+
+If this repository is **public**, git history is also UI — not an internal work log.
+
+Treat all of the following as user-facing product surface:
+
+- tracked files / docs / examples
+- filenames
+- README
+- commit messages
+- PR title / body
+- Issues
+- Release notes
+- repository About / description
+
+Do not write:
+
+- “for the owner” / “our internal notes” / “as the user asked”
+- “README is for external readers, not for us”
+- agent construction process, prompts, or chat context
+- unredacted real project paths, branches, stashes, hosts, or accounts
+- any meta-commentary only the current builders would understand
+
+Public commit messages say **what changed in the project**, not what happened in the conversation.
+
+```text
+✅ docs: clarify Project Truth quick start
+✅ docs: simplify README for solo product builders
+❌ README 改成给外部读者看的
+❌ 按 owner 要求清理内部表述
+```
+
+`PROJECT_STATE.md` may be blunt (Internal Truth).  
+Public README and git history must not expose construction noise (Public Narrative).
