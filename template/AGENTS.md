@@ -117,10 +117,17 @@ Public commit messages say **what changed in the project**, not what happened in
 
 ```text
 ✅ docs: clarify Project Truth quick start
-✅ docs: simplify README for solo product builders
+✅ docs: simplify Chinese documentation
 ❌ README 改成给外部读者看的
 ❌ 按 owner 要求清理内部表述
+❌ docs: 根据用户要求调整中文表达
 ```
+
+**Never derive a public commit title by summarizing the user's instruction.** Describe the resulting repository change instead (`Prompt → diff → title`, not `Prompt → summarize prompt → title`).
+
+Pre-commit check: would a stranger who never saw this chat understand the change from the title alone? If they would need the prompt, rewrite.
+
+Git History = Public Changelog — not an agent work log, not a user-instruction summary.
 
 `PROJECT_STATE.md` may be blunt (Internal Truth).  
 Public README and git history must not expose construction noise (Public Narrative).

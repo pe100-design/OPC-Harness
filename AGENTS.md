@@ -28,9 +28,24 @@ Do not write:
 Public commit messages describe **what changed in the project**:
 
 ```text
+✅ docs: simplify Chinese documentation
 ✅ docs: simplify README for solo product builders
+❌ docs: adopt plain Chinese voice for solo product builders
 ❌ docs: write README for external readers, not ourselves
+❌ docs: 根据用户要求调整中文表达
 ```
+
+**Never derive a public commit title by summarizing the user's instruction.**  
+Describe the resulting repository change instead.
+
+```text
+Prompt → actual diff → commit title from the diff
+≠ Prompt → summarize the prompt → commit title
+```
+
+Pre-commit check: would a stranger who never saw this chat understand the change from the title alone? If they would need the prompt, rewrite.
+
+Git History = Public Changelog. It is **not** an agent work log and **not** a summary of user instructions.
 
 Internal Truth (a product’s `PROJECT_STATE.md`) may be blunt.  
 Public Narrative (this README and git history) must not expose construction noise.
