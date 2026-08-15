@@ -116,7 +116,8 @@ Boundary sentence (keep in README):
 | When | Change |
 |------|--------|
 | **v0.1.1** | **Done** — templates + `examples/filled-project-state.md` |
-| **v0.2 candidates** | **Staleness guard** — `PROJECT_STATE` existing ≠ fresh; check before trust. **Incremental handoff** — full snapshot only on first take / agent switch / direction change / suspected drift; else sync delta. Verify before shipping. |
 | **Later** | Soft-merge into existing AGENTS.md; never require empty-repo bootstrap |
+
+Unverified mechanism candidates stay internal until VERIFY — do not list them here as a public roadmap.
 
 Absorb proven mechanisms; do not maintain competitor-difference archives. Use the open-source ecosystem as a parts bin for Project Truth.

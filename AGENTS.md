@@ -90,20 +90,6 @@ Four steps per candidate:
 4. **VERIFY** — Implement only after a real project or minimal fixture proves it; then ship in a public version.
 
 Record a specific upstream source only when code reuse, license, or attribution requires it.  
-Do not dump every research pass into the public README.
-
-```text
-see good open source
-  → extract useful mechanism
-  → fit OPC principles?
-  → adopt/adapt into harness
-  → verify
-  → release
-```
-
-Not:
-
-```text
-see project → maintain comparison archive → prove we are different
-```
+Do not dump every research pass into the public README.  
+Do not maintain a public “we are different from X” archive.
 
