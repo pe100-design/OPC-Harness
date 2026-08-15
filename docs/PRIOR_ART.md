@@ -1,8 +1,9 @@
 # Design notes / Prior art
 
-OPC Harness v0.1 借鉴了哪些已有机制，以及明确没有采用什么。
+OPC Harness 通过吸收开源生态里已经验证过的机制而进化，再把复杂度削掉交给非技术用户。  
+本文件记录：**借鉴了哪些机制、明确没有采用什么**——不是竞品对照表，也不需要为了“证明不一样”持续维护。
 
-Sources were read from README and protocol files, not star counts. Sampled 2026-08-14.
+Sources were read from README and protocol files, not star counts. Sampled 2026-08-14. Later notes may be appended as short mechanism entries (ADOPT / ADAPT / SKIP), without “我们和 X 有什么区别”章节。
 
 ## Verdict in one line
 
@@ -115,7 +116,7 @@ Boundary sentence (keep in README):
 | When | Change |
 |------|--------|
 | **v0.1.1** | **Done** — templates + `examples/filled-project-state.md` |
-| **v0.2** | `workspace-truth` check Skill: machine SAFE/STALE; human one-line; optional live production probe |
+| **v0.2 candidates** | **Staleness guard** — `PROJECT_STATE` existing ≠ fresh; check before trust. **Incremental handoff** — full snapshot only on first take / agent switch / direction change / suspected drift; else sync delta. Verify before shipping. |
 | **Later** | Soft-merge into existing AGENTS.md; never require empty-repo bootstrap |
 
-Stop competing with Spec Kit / BMAD / GSD. Use them as a parts bin for Project Truth.
+Absorb proven mechanisms; do not maintain competitor-difference archives. Use the open-source ecosystem as a parts bin for Project Truth.

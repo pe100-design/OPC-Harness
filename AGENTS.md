@@ -67,3 +67,43 @@ Judgment test after every Chinese sentence:
 > 写完一句话以后，问自己：一个中国的产品经理，在咖啡店给朋友解释自己最近做的东西，会这样说吗？  
 > 如果明显不会，就不要因为它「专业、正确、完整」而保留，重新写。
 
+## Upstream Learning Loop
+
+OPC Harness evolves by absorbing proven practices from the AI Coding ecosystem — then stripping complexity so non-technical OPC users still only see necessary conclusions.
+
+When you notice an adjacent open-source idea or mechanism:
+
+**Do not** maintain competitor-difference dossiers.  
+**Do not** expand public docs just to prove originality.  
+**Do not** require finding one specific author/repo if the mechanism itself is clear.
+
+Only ask: **is there a verified mechanism that lowers OPC cognitive cost?**
+
+Four steps per candidate:
+
+1. **UNDERSTAND** — What concrete problem does it solve, and how? Not just the buzzword.
+2. **FIT** — Does it match OPC Harness principles? Complexity stays with Agent/Harness; humans see conclusions, not Git/SRE homework.
+3. **ADOPT / ADAPT / SKIP**
+   - ADOPT — improves the current harness as-is
+   - ADAPT — useful idea, must be simplified for OPC
+   - SKIP — raises user cognitive cost or fights positioning
+4. **VERIFY** — Implement only after a real project or minimal fixture proves it; then ship in a public version.
+
+Record a specific upstream source only when code reuse, license, or attribution requires it.  
+Do not dump every research pass into the public README.
+
+```text
+see good open source
+  → extract useful mechanism
+  → fit OPC principles?
+  → adopt/adapt into harness
+  → verify
+  → release
+```
+
+Not:
+
+```text
+see project → maintain comparison archive → prove we are different
+```
+
